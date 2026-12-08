@@ -78,7 +78,7 @@ Wine Buddies has zero tolerance for objectionable content or abusive users. Post
 
 Wine Buddies is for adults 21 and older. You agree to these rules before your first comment or message. We aim to review reports within 24 hours, and content that breaks the rules is removed.
 
-To report content or contact support, email **sanahjedi@gmail.com**.
+To report content or contact support, email Wine Log Support at **winelogsupport@icloud.com**.
 
 ## Purchases
 
@@ -94,7 +94,7 @@ The app does not track you across other companies' apps or websites, and it does
 
 ## Canada (PIPEDA) and Quebec
 
-The person responsible for the protection of personal information is **Sanah Fatima**. You may contact her at **sanahjedi@gmail.com** to access, correct, or delete your personal information, or to ask questions about this policy.
+The person responsible for the protection of personal information is **Sanah Fatima**. You may contact her at Wine Log Support, **winelogsupport@icloud.com** to access, correct, or delete your personal information, or to ask questions about this policy.
 
 Personal information stored in iCloud may be stored or processed outside Canada, including in the United States, and may be subject to the laws of that country. We use it only for the purposes described in this policy.
 
@@ -106,6 +106,6 @@ If this policy changes, the new version will be posted with a new effective date
 
 ## Contact
 
-For privacy questions, support, or reports, email the developer at **sanahjedi@gmail.com**.
+For privacy questions, support, or reports, email Wine Log Support at **winelogsupport@icloud.com**.
 
 *Effective date: December 8, 2026*
