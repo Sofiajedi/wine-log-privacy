@@ -1,55 +1,111 @@
 # Privacy Policy
 
-My Personal Wine Taste Log stores your cellar on your device. The developer does not operate an account system or a server for this app, and does not collect, sell, or share personal information.
+**Effective date: December 8, 2026**
+
+This policy explains what My Personal Wine Taste Log (the "app", including its Wine Taste Buddies community features) stores, what it shares, and how you can delete it. The app is published by Sanah Fatima, who is the person responsible for privacy.
+
+The app does not use advertising, does not track you across other companies' apps or websites, and does not sell your personal information.
+
+## Age
+
+The app is intended only for adults 21 and older, and is not intended for anyone under 21. The first time you open the app, you enter your date of birth and confirm that you are 21 or older and agree to the Terms and Privacy Policy. The birthdate is checked on your iPhone and is not saved or sent anywhere. Only a yes/no confirmation that you passed, or a lock if you were under 21, is kept in the iPhone's Keychain on this device. The Keychain keeps this even if the app is deleted and reinstalled. On iOS 26 and later, the app may also ask Apple's Declared Age Range feature whether you are under 21. That feature only shares an age range, never your birthdate, and the app uses it only to block under-21 users.
 
 ## What stays on your device
 
-- Wine names, producers, regions, vintages, prices, and the places you record to buy them
-- Tasting dates, Fan / Not a Fan choices, and your notes
-- Bottle photos you take or choose
-- Text recognized from a label
-- Your age check. The first time you open the app, you enter your date of birth and confirm you are 21 or older. The app is for adults 21 and older and stays closed if you are under 21. The birthdate is checked on this device and is not saved or sent anywhere. Only a yes/no confirmation stays on the phone, so you are not asked again.
-- If you sign in with Apple, the name and email Apple shares are kept on this iPhone for your profile. They are not sent to a server. A separate anonymous member count may be saved as described below.
-- If you scan a bottle while online, the wine name may be sent to Open Food Facts to fill in a missing region, grape, or tasting note. The lookup times out quickly and is skipped when you are offline.
+These stay on your iPhone unless you choose to share them through Wine Buddies or a share sheet:
 
-Photos and label text are processed on your iPhone with Apple’s Vision framework. They are not uploaded, unless you choose Join Wine Buddies and share that bottle.
+- Wine names, producers, regions, vintages, prices, and the places you record to buy them
+- Tasting dates, Fan / Not a Fan choices, and your notes, including voice notes
+- Bottle photos you take or choose
+- Text recognized from a label (read on your iPhone with Apple's Vision framework)
+- Your settings and preferences
+
+Photos and label text are not uploaded unless you share that bottle with Wine Buddies or send it to someone.
 
 ## Contacts
 
-If you allow access to Contacts, the app reads contact names on this iPhone only so you can pick someone to tag on a wine. For a contact who is not a Wine Buddy, the app can open a text message to that person with the wine card, and it looks up that one contact’s phone number or email on this iPhone when the message is composed. Your contacts are not uploaded, and they are not linked to your identity or to any account. The contact identifiers of people you tagged recently are kept on this iPhone, and in the shared storage between the app and its iMessage extension on this iPhone, so they can be shown first next time.
+If you allow access to Contacts, the app reads contact names on this iPhone only so you can pick someone to tag on a wine. For a contact who is not a Wine Buddy, the app can open a text message to that person with the wine card, and it looks up that one contact's phone number or email on this iPhone when the message is composed. Your contacts are not uploaded, and they are not linked to your identity. The contact identifiers of people you tagged recently are kept on this iPhone, and in the shared storage between the app and its iMessage extension on this iPhone, so they can be shown first next time.
 
-## Wine Buddies
+## Wine Buddies: what is public
 
-Stay Private keeps your cellar on this iPhone. The app does not publish it.
+If you choose Join Wine Buddies, the following is saved in an Apple CloudKit **public** database and can be seen by other people using the app:
 
-Join Wine Buddies saves the nickname, avatar choices, tasting note, verdict, and bottle photo you choose to share in an Apple CloudKit public database, so other people using the app can read them. Cheers and reports of posts are saved there too. You can switch back to Stay Private in Settings. That stops new posts from being published.
+- **Posts** you share: your nickname, avatar choices, the wine name and details, your verdict, your tasting note, and the bottle photo you share
+- **Photos** attached to those posts
+- **Nicknames**
+- **Comments** you write under posts, with your nickname, avatar choices, the comment text, and the time
+- **Cheers** counts on posts
 
-Comments you write under a post are saved in the same CloudKit public database with your nickname, avatar choices, the comment text, and the time, so other people using the app can read them. You can delete your own comments. Comments are checked on your iPhone by a word filter before they are sent. Stay Private never publishes comments.
+Posts, comments, nicknames, and wine names on posts are checked on your iPhone by a word filter before they are sent. Stay Private never publishes anything.
 
-Private messages only work between two people who have added each other with their WINE-XXXX friend codes. Your friend code, nickname, and avatar choices are saved in the CloudKit public database so a buddy can find you by code, and a small friend record links your code to each buddy you add. Messages and the wine cards you send (wine name, region, year, stars, and bottle photo) are saved in your iCloud private database, in a chat shared only with that one friend through iCloud sharing, and a copy is kept on your iPhone so your chats open quickly. Messages are checked on your iPhone by a word filter before they are sent. Stay Private never sends or receives messages.
+## Wine Buddies: other information stored in iCloud
 
-When you tag a Wine Buddy on a wine, the app saves a tag in the CloudKit public database with your friend code, your nickname, the buddy’s friend code, and the wine’s details (such as name, producer, region, year, and your verdict). The buddy’s app reads the tags addressed to their friend code, and a notification can tell them that you tagged them.
+These are also stored in Apple's CloudKit:
 
-Report sends the reported post, comment, or message, the author’s nickname, and a copy of the text to the developer for review. People you block are saved only on this iPhone, and their posts, comments, and messages are hidden for you. Blocking a friend also ends your shared chat, so they can no longer message you. You can unblock them in Settings.
+- **WineTag records**: when you tag a Wine Buddy on a wine, the app saves the sender's friend code and nickname, the recipient's friend code, and the wine details in the public database so the buddy receives the tag.
+- **Friend codes**: your WINE-XXXX friend code, nickname, and avatar choices are saved in the public database so a buddy can find you.
+- **Friend links**: a small record that links your code to each buddy you add or block.
+- **Chats**: private messages and the wine cards you send (wine name, region, year, stars, and bottle photo) are saved in an iCloud private database, in a chat shared only with that one friend through iCloud sharing. A copy is kept on your iPhone.
+- **Reports**: when someone reports a post, comment, or message, the report saves the reported item, the author's nickname, and a copy of the text for the developer to review.
+- **Bans**: the developer keeps a public list of banned nicknames and, where known, banned iCloud user identifiers.
+- **Signup record**: if you sign in with Apple, the app saves a signup record in the public database holding only the date you signed in. It is keyed to your iCloud user record identifier so you are counted once. It does not include your name or email.
+- **Founding purchase record**: if you buy the founding lifetime Pro, the app saves a record keyed to your iCloud user record identifier, with the date.
+- **Push subscription**: so you can be notified when a buddy tags you, the app registers a CloudKit subscription for WineTag records addressed to your friend code.
+
+If you sign in with Apple, the name and email Apple shares are kept on this iPhone for your profile and are not sent to a server by the app.
+
+## Open Food Facts
+
+When you use Search Online, scan a barcode, or the app fills in missing wine details, the app sends your **search text** or **barcode** to Open Food Facts (world.openfoodfacts.org), a free online product database, and downloads product **images** from it. Open Food Facts receives these requests, including your IP address, under its own privacy policy. The app does not send your name, contacts, or cellar with these requests.
+
+## Where data is stored
+
+Wine Buddies data is stored in Apple iCloud (CloudKit) in the container for this app, which is hosted by Apple in data centers that may be located in the **United States**. Apple's iCloud terms and privacy policy also apply to that storage. The developer does not run a separate server.
+
+## How long data is kept, and how to delete it
+
+- Data on your iPhone stays until you delete it in the app or delete the app.
+- Wine Buddies data in iCloud stays until you delete it.
+- **Delete my Wine Buddies data** in Settings deletes your posts, comments, friend links and friend code, wine tags, the chats you own and the messages you sent, and your signup record from iCloud, and clears your Wine Buddies nickname, avatar, and friends on this iPhone. Your cellar on this iPhone and your App Store purchase stay.
+- You can delete your own comments from the comment menu.
+- To ask for deletion of anything else, or for a copy of your data, email the contact below.
+
+Cheers are stored only as a count on each post, so an individual cheer can't be removed separately.
 
 ## Wine Buddies Rules
 
 Wine Buddies has zero tolerance for objectionable content or abusive users. Posts, comments, or messages that are hateful, harassing, sexual, violent, or spam are removed, and people who post them are banned.
 
-Wine Buddies is for adults 21 and older. You agree to these rules before your first comment or message. Reported content is reviewed within 24 hours, and content that breaks the rules is removed.
+Wine Buddies is for adults 21 and older. You agree to these rules before your first comment or message. We aim to review reports within 24 hours, and content that breaks the rules is removed.
 
-## Member sign-in count
-
-If you sign in with Apple, the app saves an anonymous record in an Apple CloudKit public database so it can show how many people have signed in to Wine Log. The record holds only the date you signed in. It does not include your name or email. Your iCloud account is used only to make sure you are counted once. If iCloud is turned off or cannot be reached, you are not counted until it is available. Continuing as a guest is not counted.
+To report content or contact support, email **sanahjedi@gmail.com**.
 
 ## Purchases
 
-If you buy the app, or later buy a one-time Pro unlock, Apple processes the payment. The app does not receive your payment card details. Apple’s privacy policy describes how the App Store handles purchases.
+Apple processes all payments. The app does not receive your payment card details. Apple's privacy policy describes how the App Store handles purchases.
 
 ## Links you add
 
 If you save a web address under Where to Buy and tap it, iOS opens that address. The app does not see what you do on that site.
 
+## Do Not Track
+
+The app does not track you across other companies' apps or websites, and it does not respond differently to Do Not Track signals from your browser or device, because it does not track you at all.
+
+## Canada (PIPEDA) and Quebec
+
+The person responsible for the protection of personal information is **Sanah Fatima**. You may contact her at **sanahjedi@gmail.com** to access, correct, or delete your personal information, or to ask questions about this policy.
+
+Personal information stored in iCloud may be stored or processed outside Canada, including in the United States, and may be subject to the laws of that country. We use it only for the purposes described in this policy.
+
+If you are in Quebec, you may also contact the person responsible about consent to the collection, use, and disclosure of your personal information, and about your rights under Quebec's privacy laws.
+
+## Changes
+
+If this policy changes, the new version will be posted with a new effective date.
+
 ## Contact
 
-For privacy questions, email the developer at sanahjedi@gmail.com.
+For privacy questions, support, or reports, email the developer at **sanahjedi@gmail.com**.
+
+*Effective date: December 8, 2026*
