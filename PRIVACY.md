@@ -8,7 +8,7 @@ The app does not use advertising, does not track you across other companies' app
 
 ## Age
 
-The app is intended only for adults 21 and older, and is not intended for anyone under 21. The first time you open the app, you enter your date of birth and confirm that you are 21 or older and agree to the Terms and Privacy Policy. The birthdate is checked on your iPhone and is not saved or sent anywhere. Only a yes/no confirmation that you passed, or a lock if you were under 21, is kept in the iPhone's Keychain on this device. The Keychain keeps this even if the app is deleted and reinstalled. On iOS 26 and later, the app may also ask Apple's Declared Age Range feature whether you are under 21. That feature only shares an age range, never your birthdate, and the app uses it only to block under-21 users.
+The app is intended only for adults 21 and older, and is not intended for anyone under 21. The first time you open the app, you enter your date of birth and confirm that you are 21 or older and agree to the Terms and Privacy Policy. The birthdate is checked on your iPhone and is not saved or sent anywhere. Only a yes/no confirmation that you passed, or a lock if you were under 21, is kept in the iPhone's Keychain on this device. The Keychain keeps this even if the app is deleted and reinstalled.
 
 ## Your cellar: on your iPhone and in your private iCloud
 
