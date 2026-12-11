@@ -93,7 +93,7 @@ To report content or contact support, email Wine Log Support at **winelogsupport
 
 Apple processes all payments. The app does not receive your payment card details. Apple's privacy policy describes how the App Store handles purchases.
 
-The first 5,000 members can join Lifetime Pro Membership with one payment of $19.99, or $14.99 with a friend code. After the first 5,000 members, Pro Membership is offered as a $29.99 per year auto-renewing subscription. The subscription renews automatically every year unless you cancel at least 24 hours before the end of the current year. You can manage or cancel it in your Apple Account settings.
+The Founder Price for the first 5,000 members is $19.99, a one-time payment for Lifetime Pro Membership. The Share with a Friend price is $14.99, so you get $5 off just for sharing. After the first 5,000 members, Pro Membership is offered as a $29.99 per year auto-renewing subscription. The subscription renews automatically every year unless you cancel at least 24 hours before the end of the current year. You can manage or cancel it in your Apple Account settings.
 
 ## Links you add
 
