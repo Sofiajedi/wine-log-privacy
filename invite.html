@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>You've been invited to Wine Log</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: linear-gradient(180deg, #ffffff 0%, #eef2f7 100%); color: #3b2a22; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  main { max-width: 520px; margin: 0 auto; padding: 36px 20px 56px; }
+  .brand { text-align: center; letter-spacing: .22em; font-size: .78rem; font-weight: 600; color: #3b2a22; margin: 0 0 18px; }
+  .card { background: #ffffff; border: 1px solid #d9dfe8; border-radius: 22px; padding: 28px 22px; text-align: center; box-shadow: 0 8px 28px rgba(60, 70, 90, .10); }
+  h1 { font-family: Georgia, "Times New Roman", serif; color: #6e2438; font-size: 1.85rem; line-height: 1.2; margin: 0 0 10px; }
+  .offer { font-size: 1.08rem; font-weight: 600; margin: 0 0 4px; }
+  .price { font-family: Georgia, "Times New Roman", serif; color: #6e2438; font-size: 2.6rem; font-weight: 700; margin: 8px 0 0; }
+  .price s { color: #8a7c72; font-size: 1.3rem; font-weight: 400; margin-right: 8px; }
+  .pill { display: inline-block; margin: 8px 0 18px; padding: 6px 14px; border-radius: 999px; color: #fff; font-size: .85rem; font-weight: 700; background: linear-gradient(180deg, #4f6888, #6e2438); }
+  .codebox { margin: 4px 0 18px; padding: 14px; border: 1px dashed #b9a98f; border-radius: 14px; background: #fbf7ef; }
+  .codelabel { color: #7a6a5e; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 4px; }
+  .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.7rem; font-weight: 700; letter-spacing: .08em; color: #3b2a22; margin: 0 0 10px; word-break: break-all; }
+  .btn { display: block; width: 100%; padding: 14px 16px; margin: 10px 0 0; border-radius: 14px; border: 1px solid transparent; font-size: 1.05rem; font-weight: 600; text-decoration: none; cursor: pointer; font-family: inherit; }
+  .primary { background: #6e2438; color: #fff; }
+  .secondary { background: #fff; color: #6e2438; border-color: #6e2438; }
+  .copy { display: inline-block; width: auto; padding: 8px 18px; margin: 0; font-size: .95rem; background: #fff; color: #6e2438; border-color: #6e2438; }
+  .note { color: #7a6a5e; font-size: .92rem; margin: 18px 0 0; }
+  .fine { color: #7a6a5e; font-size: .85rem; text-align: center; margin: 22px 0 0; }
+  .fine a { color: #6e2438; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+<p class="brand">WINE LOG</p>
+<section class="card">
+  <h1>You've been invited to Wine Log</h1>
+  <p class="offer">Get $5 off Lifetime Pro Membership</p>
+  <p class="price"><s>$19.99</s>$14.99</p>
+  <span class="pill">$5 off with your friend's code</span>
+
+  <div class="codebox" id="codebox" hidden>
+    <p class="codelabel">Your invite code</p>
+    <p class="code" id="code"></p>
+    <button type="button" class="btn copy" id="copy">Copy Code</button>
+    <span id="copied" role="status" aria-live="polite"></span>
+  </div>
+
+  <a class="btn primary" href="https://apps.apple.com/app/id6841693023">Download on the App Store</a>
+  <a class="btn secondary" id="open" href="winelog://invite">Open in Wine Log</a>
+
+  <p class="note">Already have Wine Log? Tap Open in Wine Log to save your $5 off code for when you're ready to upgrade.</p>
+</section>
+<p class="fine">Wine Log is for adults 21 and older. <a href="./">Privacy Policy</a> &middot; <a href="support.html">Support</a></p>
+</main>
+<script>
+(function () {
+  "use strict";
+  var raw = new URLSearchParams(window.location.search).get("code") || "";
+  var code = raw.trim().toUpperCase();
+  var valid = /^WINE-[A-Z0-9]{4}$/.test(code);
+  var openLink = document.getElementById("open");
+  var copyButton = document.getElementById("copy");
+  var copied = document.getElementById("copied");
+
+  if (valid) {
+    document.getElementById("code").textContent = code;
+    document.getElementById("codebox").hidden = false;
+    openLink.setAttribute("href", "winelog://invite?code=" + encodeURIComponent(code));
+
+    copyButton.addEventListener("click", function () {
+      function done(ok) { copied.textContent = ok ? " Copied" : " Press and hold the code to copy it"; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(function () { done(true); }, function () { done(false); });
+        return;
+      }
+      try {
+        var area = document.createElement("textarea");
+        area.value = code;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(area);
+        done(ok);
+      } catch (e) { done(false); }
+    });
+
+    // Try the app once on load from a hidden frame, so a missing app never navigates this page away.
+    try {
+      var frame = document.createElement("iframe");
+      frame.style.display = "none";
+      frame.setAttribute("aria-hidden", "true");
+      frame.src = openLink.getAttribute("href");
+      document.body.appendChild(frame);
+      setTimeout(function () { if (frame.parentNode) { frame.parentNode.removeChild(frame); } }, 2000);
+    } catch (e) { /* the buttons still work */ }
+  }
+})();
+</script>
+</body>
+</html>
