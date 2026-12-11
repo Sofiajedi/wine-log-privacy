@@ -39,8 +39,10 @@ If you choose Join Wine Buddies, the following is saved in an Apple CloudKit **p
 - **Nicknames**
 - **Comments** you write under posts, with your nickname, avatar choices, the comment text, and the time
 - **Cheers** counts on posts
+- **Wine events** you post: the title, venue name, city or ZIP of the event, start time, an optional link and price, a short description, your nickname and avatar choices, and the time. The city or ZIP you type to find events near you stays on your iPhone; it is not your location, and the app does not ask for location access. When you search for events, that city or ZIP is sent to iCloud only as a search term.
+- **Wine deals** you post: the deal title, store name, discount text, a link to the deal, an optional promo code, an optional city or ZIP (blank means an online deal), the end date, a short description, for a shop deal the business name and a Shop label, your nickname and avatar choices, and the time. When you look for deals, the city or ZIP you typed is sent to iCloud only as a search term, the same as for events. Tapping a deal link opens it in Safari; the deal and the link come from a member, not from Wine Log, and Wine Log does not sell wine.
 
-Posts, comments, nicknames, and wine names on posts are checked on your iPhone by a word filter before they are sent. Stay Private never publishes anything.
+Posts, comments, events, deals, nicknames, and wine names on posts are checked on your iPhone by a word filter before they are sent. Stay Private never publishes anything.
 
 ## Wine Buddies: other information stored in iCloud
 
@@ -50,10 +52,10 @@ These are also stored in Apple's CloudKit:
 - **Friend codes**: your WINE-XXXX friend code, nickname, and avatar choices are saved in the public database so a buddy can find you.
 - **Friend links**: a small record that links your code to each buddy you add or block.
 - **Chats**: private messages and the wine cards you send (wine name, region, year, stars, and bottle photo) are saved in an iCloud private database, in a chat shared only with that one friend through iCloud sharing. A copy is kept on your iPhone.
-- **Reports**: when someone reports a post, comment, or message, the report saves the reported item, the author's nickname, and a copy of the text for the developer to review.
+- **Reports**: when someone reports a post, event, deal, comment, or message, the report saves the reported item, the author's nickname, and a copy of the text for the developer to review.
 - **Bans**: the developer keeps a public list of banned nicknames and, where known, banned iCloud user identifiers.
 - **Signup record**: if you sign in with Apple, the app saves a signup record in the public database holding only the date you signed in. It is keyed to your iCloud user record identifier so you are counted once. It does not include your name or email.
-- **Founding purchase record**: if you buy the founding lifetime Pro, the app saves a record keyed to your iCloud user record identifier, with the date.
+- **Founding purchase record**: if you buy the introductory Lifetime Pro Membership, the app saves a record keyed to your iCloud user record identifier, with the date.
 - **Push subscription**: so you can be notified when a buddy tags you, the app registers a CloudKit subscription for WineTag records addressed to your friend code.
 
 If you sign in with Apple, the name and email Apple shares are kept on this iPhone for your profile and are not sent to a server by the app.
@@ -71,7 +73,7 @@ Wine Buddies data, and the copy of your cellar in your private iCloud, are store
 - Data on your iPhone stays until you delete it in the app or delete the app.
 - Your cellar in your private iCloud stays until you delete the bottles in the app, which removes them from iCloud too, or you delete this app's data under Settings, your name, iCloud, Manage Account Storage on your iPhone.
 - Wine Buddies data in iCloud stays until you delete it.
-- **Delete my Wine Buddies data** in Settings deletes your posts, comments, friend links and friend code, wine tags, the chats you own and the messages you sent, and your signup record from iCloud, and clears your Wine Buddies nickname, avatar, and friends on this iPhone. Your cellar (on your iPhone and in your private iCloud) and your App Store purchase stay.
+- **Delete my Wine Buddies data** in Settings deletes your posts, events, deals, comments, friend links and friend code, wine tags, the chats you own and the messages you sent, and your signup record from iCloud, and clears your Wine Buddies nickname, avatar, and friends on this iPhone. Your cellar (on your iPhone and in your private iCloud) and your App Store purchase stay.
 - You can delete your own comments from the comment menu.
 - To ask for deletion of anything else, or for a copy of your data, email the contact below.
 
@@ -79,15 +81,19 @@ Cheers are stored only as a count on each post, so an individual cheer can't be 
 
 ## Wine Buddies Rules
 
-Wine Buddies has zero tolerance for objectionable content or abusive users. Posts, comments, or messages that are hateful, harassing, sexual, violent, or spam are removed, and people who post them are banned.
+Wine Buddies has zero tolerance for objectionable content or abusive users. Posts, events, deals, comments, or messages that are hateful, harassing, sexual, violent, or spam are removed, and people who post them are banned.
 
 Wine Buddies is for adults 21 and older. You agree to these rules before your first comment or message. We aim to review reports within 24 hours, and content that breaks the rules is removed.
+
+Individuals may not sell wine in Wine Buddies. Shop deals must come from licensed wine shops, wineries, or bars posting for their own business, and the person posting must be authorized to do so. Wine Log doesn’t sell wine or handle payments; purchases happen with the shop, and you must be 21 or older.
 
 To report content or contact support, email Wine Log Support at **winelogsupport@icloud.com**.
 
 ## Purchases
 
 Apple processes all payments. The app does not receive your payment card details. Apple's privacy policy describes how the App Store handles purchases.
+
+The first 5,000 members can join Lifetime Pro Membership with one payment of $19.99, or $14.99 with a friend code. After the first 5,000 members, Pro Membership is offered as a $29.99 per year auto-renewing subscription. The subscription renews automatically every year unless you cancel at least 24 hours before the end of the current year. You can manage or cancel it in your Apple Account settings.
 
 ## Links you add
 
