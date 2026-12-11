@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Effective date: December 8, 2026**
+**Effective date: December 11, 2026**
 
-This policy explains what My Personal Wine Taste Log (the "app", including its Wine Taste Buddies community features) stores, what it shares, and how you can delete it. The app is published by Sanah Fatima, who is the person responsible for privacy.
+This policy explains what My Personal Wine Taste Log (the "app", including its Wine Taste Buddies community features) stores, what it shares, and how you can delete it. The app is published by Sofia Lincoln, who is the person responsible for privacy.
 
 The app does not use advertising, does not track you across other companies' apps or websites, and does not sell your personal information.
 
@@ -99,7 +99,7 @@ The app does not track you across other companies' apps or websites, and it does
 
 ## Canada (PIPEDA) and Quebec
 
-The person responsible for the protection of personal information is **Sanah Fatima**. You may contact her through Wine Log Support at **winelogsupport@icloud.com** to access, correct, or delete your personal information, or to ask questions about this policy.
+The person responsible for the protection of personal information is **Sofia Lincoln**. You may contact her through Wine Log Support at **winelogsupport@icloud.com** to access, correct, or delete your personal information, or to ask questions about this policy.
 
 Personal information stored in iCloud may be stored or processed outside Canada, including in the United States, and may be subject to the laws of that country. We use it only for the purposes described in this policy.
 
@@ -113,4 +113,4 @@ If this policy changes, the new version will be posted with a new effective date
 
 For privacy questions, support, or reports, email Wine Log Support at **winelogsupport@icloud.com**.
 
-*Effective date: December 8, 2026*
+*Effective date: December 11, 2026*
