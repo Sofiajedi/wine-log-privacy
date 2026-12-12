@@ -6,19 +6,82 @@
 <title>Privacy Policy · My Personal Wine Taste Log</title>
 <style>
   :root { color-scheme: light; }
-  body { margin: 0; background: #fbf7ef; color: #3b2a22; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
-  h1 { font-family: Georgia, "Times New Roman", serif; color: #6e2438; font-size: 2rem; margin: 0 0 4px; }
-  h2 { font-family: Georgia, "Times New Roman", serif; color: #6e2438; font-size: 1.3rem; margin: 32px 0 8px; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 8% 4%, rgba(174, 195, 220, 0.55) 0%, rgba(174, 195, 220, 0) 48%),
+      radial-gradient(circle at 92% 88%, rgba(180, 199, 223, 0.50) 0%, rgba(180, 199, 223, 0) 52%),
+      linear-gradient(180deg, #e1e9f3 0%, #dce5f0 42%, #d3deec 100%);
+    color: #1c2129;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.62;
+  }
+  main { max-width: 740px; margin: 0 auto; padding: 36px 20px 64px; }
+  .brand {
+    text-align: center;
+    letter-spacing: .22em;
+    font-size: .78rem;
+    font-weight: 700;
+    color: #3b5273;
+    margin: 0 0 18px;
+  }
+  .card {
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.88) 0%, rgba(244, 248, 253, 0.76) 100%);
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.92);
+    border-radius: 24px;
+    padding: 32px 26px;
+    box-shadow:
+      0 14px 36px rgba(46, 67, 97, 0.12),
+      0 2px 6px rgba(46, 67, 97, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2e4361;
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 0 0 8px;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2e4361;
+    font-size: 1.22rem;
+    margin: 26px 0 8px;
+  }
+  h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3b5273;
+    font-size: 1.08rem;
+    margin: 22px 0 6px;
+  }
   p, li { font-size: 1.02rem; }
-  ul { padding-left: 1.2em; }
-  li { margin: 6px 0; }
-  a { color: #6e2438; }
-  .updated { color: #7a6a5e; font-size: .95rem; margin-top: 0; }
+  p { margin: 0 0 12px; color: #263140; }
+  ul { margin: 0 0 14px; padding-left: 20px; color: #263140; }
+  li { margin-bottom: 6px; }
+  a { color: #2e4361; text-underline-offset: 2px; }
+  .updated { color: #52647c; font-size: .92rem; margin: 0 0 24px; }
+  .footer {
+    text-align: center;
+    color: #4a5361;
+    font-size: .86rem;
+    margin-top: 22px;
+  }
+  .footer a { color: #2e4361; }
+  @media (max-width: 480px) {
+    main { padding: 24px 12px 44px; }
+    .card { padding: 24px 18px; border-radius: 20px; }
+    h1 { font-size: 1.75rem; }
+  }
 </style>
 </head>
 <body>
 <main>
+  <p class="brand">MY PERSONAL WINE TASTE LOG</p>
+  <article class="card">
 <h1>Privacy Policy</h1>
 <p class="updated">Effective date: December 11, 2026</p>
 <p>This policy explains what My Personal Wine Taste Log (the "app", including its Wine Taste Buddies community features) stores, what it shares, and how you can delete it. The app is published by Sofia Lincoln, who is the person responsible for privacy.</p>
@@ -98,6 +161,11 @@
 <p>If this policy changes, the new version will be posted with a new effective date.</p>
 <h2>Contact</h2>
 <p>For privacy questions, support, or reports, email Wine Log Support at <strong><a href="mailto:winelogsupport@icloud.com">winelogsupport@icloud.com</a></strong>.</p>
+  </article>
+  <p class="footer">
+    <a href="https://sofiajedi.github.io/wine-log-privacy/support.html">Support</a> &middot;
+    <a href="https://sofiajedi.github.io/wine-log-privacy/terms.html">Terms of Use</a>
+  </p>
 </main>
 </body>
 </html>
