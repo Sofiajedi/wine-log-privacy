@@ -8,25 +8,127 @@
 <style>
   :root { color-scheme: light; }
   * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; background: linear-gradient(180deg, #ffffff 0%, #eef2f7 100%); color: #3b2a22; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 8% 4%, rgba(174, 195, 220, 0.55) 0%, rgba(174, 195, 220, 0) 48%),
+      radial-gradient(circle at 92% 88%, rgba(180, 199, 223, 0.50) 0%, rgba(180, 199, 223, 0) 52%),
+      linear-gradient(180deg, #e1e9f3 0%, #dce5f0 42%, #d3deec 100%);
+    color: #1c2129;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
   main { max-width: 520px; margin: 0 auto; padding: 36px 20px 56px; }
-  .brand { text-align: center; letter-spacing: .22em; font-size: .78rem; font-weight: 600; color: #3b2a22; margin: 0 0 18px; }
-  .card { background: #ffffff; border: 1px solid #d9dfe8; border-radius: 22px; padding: 28px 22px; text-align: center; box-shadow: 0 8px 28px rgba(60, 70, 90, .10); }
-  h1 { font-family: Georgia, "Times New Roman", serif; color: #6e2438; font-size: 1.85rem; line-height: 1.2; margin: 0 0 10px; }
-  .offer { font-size: 1.08rem; font-weight: 600; margin: 0 0 4px; }
-  .price { font-family: Georgia, "Times New Roman", serif; color: #6e2438; font-size: 2.6rem; font-weight: 700; margin: 8px 0 0; }
-  .price s { color: #8a7c72; font-size: 1.3rem; font-weight: 400; margin-right: 8px; }
-  .pill { display: inline-block; margin: 8px 0 18px; padding: 6px 14px; border-radius: 999px; color: #fff; font-size: .85rem; font-weight: 700; background: linear-gradient(180deg, #4f6888, #6e2438); }
-  .codebox { margin: 4px 0 18px; padding: 14px; border: 1px dashed #b9a98f; border-radius: 14px; background: #fbf7ef; }
-  .codelabel { color: #7a6a5e; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 4px; }
-  .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.7rem; font-weight: 700; letter-spacing: .08em; color: #3b2a22; margin: 0 0 10px; word-break: break-all; }
-  .btn { display: block; width: 100%; padding: 14px 16px; margin: 10px 0 0; border-radius: 14px; border: 1px solid transparent; font-size: 1.05rem; font-weight: 600; text-decoration: none; cursor: pointer; font-family: inherit; }
-  .primary { background: #6e2438; color: #fff; }
-  .secondary { background: #fff; color: #6e2438; border-color: #6e2438; }
-  .copy { display: inline-block; width: auto; padding: 8px 18px; margin: 0; font-size: .95rem; background: #fff; color: #6e2438; border-color: #6e2438; }
-  .note { color: #7a6a5e; font-size: .92rem; margin: 18px 0 0; }
-  .fine { color: #7a6a5e; font-size: .85rem; text-align: center; margin: 22px 0 0; }
-  .fine a { color: #6e2438; }
+  .brand {
+    text-align: center;
+    letter-spacing: .22em;
+    font-size: .78rem;
+    font-weight: 700;
+    color: #3b5273;
+    margin: 0 0 18px;
+  }
+  .card {
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.86) 0%, rgba(244, 248, 253, 0.72) 100%);
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.92);
+    border-radius: 24px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow:
+      0 14px 36px rgba(46, 67, 97, 0.12),
+      0 2px 6px rgba(46, 67, 97, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2e4361;
+    font-size: 1.85rem;
+    line-height: 1.2;
+    margin: 0 0 10px;
+  }
+  .offer { font-size: 1.06rem; font-weight: 600; color: #364152; margin: 0 0 4px; }
+  .price {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2e4361;
+    font-size: 2.65rem;
+    font-weight: 700;
+    margin: 8px 0 0;
+  }
+  .price s { color: #6c7a8e; font-size: 1.3rem; font-weight: 400; margin-right: 8px; }
+  .pill {
+    display: inline-block;
+    margin: 10px 0 18px;
+    padding: 6px 15px;
+    border-radius: 999px;
+    color: #fff;
+    font-size: .85rem;
+    font-weight: 600;
+    background: linear-gradient(180deg, #3f587a 0%, #2b3f5c 100%);
+    box-shadow: 0 4px 12px rgba(43, 63, 92, 0.18);
+  }
+  .codebox {
+    margin: 4px 0 18px;
+    padding: 15px;
+    border: 1px dashed rgba(59, 82, 115, 0.35);
+    border-radius: 16px;
+    background: rgba(235, 242, 250, 0.65);
+  }
+  .codelabel {
+    color: #4e6687;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+  }
+  .code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    color: #1c2838;
+    margin: 0 0 10px;
+    word-break: break-all;
+  }
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    margin: 10px 0 0;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 1.02rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .primary {
+    background: linear-gradient(180deg, #3b5273 0%, #2a3e5a 100%);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(42, 62, 90, 0.22);
+  }
+  .secondary {
+    background: rgba(255, 255, 255, 0.78);
+    color: #2e4361;
+    border-color: rgba(59, 82, 115, 0.32);
+    box-shadow: 0 2px 8px rgba(46, 67, 97, 0.06);
+  }
+  .copy {
+    display: inline-block;
+    width: auto;
+    padding: 8px 18px;
+    margin: 0;
+    font-size: .92rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #2e4361;
+    border-color: rgba(59, 82, 115, 0.30);
+  }
+  .note { color: #4a5361; font-size: .92rem; margin: 18px 0 0; }
+  .fine { color: #4a5361; font-size: .85rem; text-align: center; margin: 22px 0 0; }
+  .fine a { color: #2e4361; }
   [hidden] { display: none !important; }
 </style>
 </head>
