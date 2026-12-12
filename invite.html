@@ -6,16 +6,17 @@
 <meta name="robots" content="noindex">
 <title>You've been invited to Wine Log</title>
 <style>
-  :root { color-scheme: light; }
+  :root { color-scheme: light; --cerulean: #1C82DC; --cerulean-text: #156ec2; --ink: #0f253d; --ink-body: #18304b; --muted: #516b86; }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     min-height: 100vh;
     background:
-      radial-gradient(circle at 8% 4%, rgba(174, 195, 220, 0.55) 0%, rgba(174, 195, 220, 0) 48%),
-      radial-gradient(circle at 92% 88%, rgba(180, 199, 223, 0.50) 0%, rgba(180, 199, 223, 0) 52%),
-      linear-gradient(180deg, #e1e9f3 0%, #dce5f0 42%, #d3deec 100%);
-    color: #1c2129;
+      radial-gradient(ellipse 60% 40% at 8% 0%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
+      radial-gradient(ellipse 50% 35% at 92% 4%, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 70%),
+      linear-gradient(180deg, #eff7fe 0%, #e4f2fd 46%, #eef7fe 80%, #f5faff 100%);
+    background-attachment: fixed;
+    color: #0f253d;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.55;
   }
@@ -25,38 +26,41 @@
     letter-spacing: .22em;
     font-size: .78rem;
     font-weight: 700;
-    color: #3b5273;
+    color: #156ec2;
     margin: 0 0 18px;
   }
+  .brand::after { content: ""; display: block; width: 44px; height: 3px; margin: 10px auto 0; border-radius: 3px; background: linear-gradient(180deg, #3fa8f6 0%, #1C82DC 50%, #1162b5 100%); }
+  a:hover { color: var(--cerulean); }
   .card {
-    background: linear-gradient(160deg, rgba(255, 255, 255, 0.86) 0%, rgba(244, 248, 253, 0.72) 100%);
-    -webkit-backdrop-filter: blur(18px);
-    backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.92);
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.35) 6%, rgba(255, 255, 255, 0) 16%),
+      linear-gradient(125deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 40%),
+      linear-gradient(155deg, #ffffff 0%, #fafdff 55%, #f2f8fe 100%);
+    border: 1px solid rgba(28, 130, 220, 0.18);
     border-radius: 24px;
     padding: 28px 22px;
     text-align: center;
     box-shadow:
-      0 14px 36px rgba(46, 67, 97, 0.12),
-      0 2px 6px rgba(46, 67, 97, 0.06),
-      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      0 6px 20px rgba(18, 86, 158, 0.08),
+      0 1.5px 4px rgba(18, 86, 158, 0.05),
+      inset 0 1.5px 0 #ffffff;
   }
   h1 {
     font-family: Georgia, "Times New Roman", serif;
-    color: #2e4361;
+    color: #0f253d;
     font-size: 1.85rem;
     line-height: 1.2;
     margin: 0 0 10px;
   }
-  .offer { font-size: 1.06rem; font-weight: 600; color: #364152; margin: 0 0 4px; }
+  .offer { font-size: 1.06rem; font-weight: 600; color: #18304b; margin: 0 0 4px; }
   .price {
     font-family: Georgia, "Times New Roman", serif;
-    color: #2e4361;
+    color: #0f253d;
     font-size: 2.65rem;
     font-weight: 700;
     margin: 8px 0 0;
   }
-  .price s { color: #6c7a8e; font-size: 1.3rem; font-weight: 400; margin-right: 8px; }
+  .price s { color: #64788f; font-size: 1.3rem; font-weight: 400; margin-right: 8px; }
   .pill {
     display: inline-block;
     margin: 10px 0 18px;
@@ -65,18 +69,22 @@
     color: #fff;
     font-size: .85rem;
     font-weight: 600;
-    background: linear-gradient(180deg, #3f587a 0%, #2b3f5c 100%);
-    box-shadow: 0 4px 12px rgba(43, 63, 92, 0.18);
+background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.16) 38%, rgba(255, 255, 255, 0) 49%),
+      linear-gradient(180deg, #3fa8f6 0%, #2088e3 45%, #1572c9 52%, #1162b5 100%);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    text-shadow: 0 1px 1px rgba(8, 52, 108, 0.25);
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 4px 12px rgba(20, 102, 189, 0.28);
   }
   .codebox {
     margin: 4px 0 18px;
     padding: 15px;
-    border: 1px dashed rgba(59, 82, 115, 0.35);
+    border: 1px dashed rgba(28, 130, 220, 0.30);
     border-radius: 16px;
-    background: rgba(235, 242, 250, 0.65);
+    background: linear-gradient(180deg, #ffffff 0%, #f4f9fe 100%);
   }
   .codelabel {
-    color: #4e6687;
+    color: #156ec2;
     font-size: .78rem;
     font-weight: 600;
     letter-spacing: .12em;
@@ -88,7 +96,7 @@
     font-size: 1.7rem;
     font-weight: 700;
     letter-spacing: .08em;
-    color: #1c2838;
+    color: #0f253d;
     margin: 0 0 10px;
     word-break: break-all;
   }
@@ -106,15 +114,19 @@
     font-family: inherit;
   }
   .primary {
-    background: linear-gradient(180deg, #3b5273 0%, #2a3e5a 100%);
+background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.16) 38%, rgba(255, 255, 255, 0) 49%),
+      linear-gradient(180deg, #3fa8f6 0%, #2088e3 45%, #1572c9 52%, #1162b5 100%);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    text-shadow: 0 1px 1px rgba(8, 52, 108, 0.25);
     color: #fff;
-    box-shadow: 0 6px 18px rgba(42, 62, 90, 0.22);
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 4px 12px rgba(20, 102, 189, 0.28);
   }
   .secondary {
-    background: rgba(255, 255, 255, 0.78);
-    color: #2e4361;
-    border-color: rgba(59, 82, 115, 0.32);
-    box-shadow: 0 2px 8px rgba(46, 67, 97, 0.06);
+    background: linear-gradient(180deg, #ffffff 0%, #f4f9fe 100%);
+    color: #156ec2;
+    border-color: rgba(28, 130, 220, 0.22);
+    box-shadow: inset 0 1px 0 #ffffff, 0 2px 6px rgba(18, 86, 158, 0.07);
   }
   .copy {
     display: inline-block;
@@ -122,13 +134,13 @@
     padding: 8px 18px;
     margin: 0;
     font-size: .92rem;
-    background: rgba(255, 255, 255, 0.9);
-    color: #2e4361;
-    border-color: rgba(59, 82, 115, 0.30);
+    background: linear-gradient(180deg, #ffffff 0%, #f4f9fe 100%);
+    color: #156ec2;
+    border-color: rgba(28, 130, 220, 0.22);
   }
-  .note { color: #4a5361; font-size: .92rem; margin: 18px 0 0; }
-  .fine { color: #4a5361; font-size: .85rem; text-align: center; margin: 22px 0 0; }
-  .fine a { color: #2e4361; }
+  .note { color: #516b86; font-size: .92rem; margin: 18px 0 0; }
+  .fine { color: #516b86; font-size: .85rem; text-align: center; margin: 22px 0 0; }
+  .fine a { color: #156ec2; }
   [hidden] { display: none !important; }
 </style>
 </head>

@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Terms of Use — My Personal Wine Taste Log</title>
 <style>
-  :root { color-scheme: light; }
+  :root { color-scheme: light; --cerulean: #1C82DC; --cerulean-text: #156ec2; --ink: #0f253d; --ink-body: #18304b; --muted: #516b86; }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     min-height: 100vh;
     background:
-      radial-gradient(circle at 8% 4%, rgba(174, 195, 220, 0.55) 0%, rgba(174, 195, 220, 0) 48%),
-      radial-gradient(circle at 92% 88%, rgba(180, 199, 223, 0.50) 0%, rgba(180, 199, 223, 0) 52%),
-      linear-gradient(180deg, #e1e9f3 0%, #dce5f0 42%, #d3deec 100%);
-    color: #1c2129;
+      radial-gradient(ellipse 60% 40% at 8% 0%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
+      radial-gradient(ellipse 50% 35% at 92% 4%, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 70%),
+      linear-gradient(180deg, #eff7fe 0%, #e4f2fd 46%, #eef7fe 80%, #f5faff 100%);
+    background-attachment: fixed;
+    color: #0f253d;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.62;
   }
@@ -24,46 +25,49 @@
     letter-spacing: .22em;
     font-size: .78rem;
     font-weight: 700;
-    color: #3b5273;
+    color: #156ec2;
     margin: 0 0 18px;
   }
+  .brand::after { content: ""; display: block; width: 44px; height: 3px; margin: 10px auto 0; border-radius: 3px; background: linear-gradient(180deg, #3fa8f6 0%, #1C82DC 50%, #1162b5 100%); }
+  a:hover { color: var(--cerulean); }
   .card {
-    background: linear-gradient(160deg, rgba(255, 255, 255, 0.88) 0%, rgba(244, 248, 253, 0.76) 100%);
-    -webkit-backdrop-filter: blur(18px);
-    backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.92);
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.35) 6%, rgba(255, 255, 255, 0) 16%),
+      linear-gradient(125deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 40%),
+      linear-gradient(155deg, #ffffff 0%, #fafdff 55%, #f2f8fe 100%);
+    border: 1px solid rgba(28, 130, 220, 0.18);
     border-radius: 24px;
     padding: 32px 26px;
     box-shadow:
-      0 14px 36px rgba(46, 67, 97, 0.12),
-      0 2px 6px rgba(46, 67, 97, 0.06),
-      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      0 6px 20px rgba(18, 86, 158, 0.08),
+      0 1.5px 4px rgba(18, 86, 158, 0.05),
+      inset 0 1.5px 0 #ffffff;
   }
   h1 {
     font-family: Georgia, "Times New Roman", serif;
-    color: #2e4361;
+    color: #0f253d;
     font-size: 2rem;
     line-height: 1.2;
     margin: 0 0 8px;
   }
-  .updated { color: #52647c; font-size: .92rem; margin: 0 0 24px; }
+  .updated { color: #516b86; font-size: .92rem; margin: 0 0 24px; }
   h2 {
     font-family: Georgia, "Times New Roman", serif;
-    color: #2e4361;
+    color: #0f253d;
     font-size: 1.22rem;
     margin: 26px 0 8px;
   }
-  p { margin: 0 0 12px; color: #263140; }
-  ul { margin: 0 0 14px; padding-left: 20px; color: #263140; }
+  p { margin: 0 0 12px; color: #18304b; }
+  ul { margin: 0 0 14px; padding-left: 20px; color: #18304b; }
   li { margin-bottom: 6px; }
-  a { color: #2e4361; }
+  a { color: #156ec2; }
   .footer {
     text-align: center;
-    color: #4a5361;
+    color: #516b86;
     font-size: .86rem;
     margin-top: 22px;
   }
-  .footer a { color: #2e4361; }
+  .footer a { color: #156ec2; }
 </style>
 </head>
 <body>
