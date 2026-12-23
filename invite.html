@@ -9,8 +9,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <style>
-  .app-icon { display: block; width: 72px; height: 72px; margin: 0 auto 14px; border-radius: 16px; border: 1px solid rgba(28, 130, 220, 0.22); box-shadow: 0 6px 16px rgba(18, 86, 158, 0.18); }
-  :root { color-scheme: light; --cerulean: #1C82DC; --cerulean-text: #156ec2; --ink: #0f253d; --ink-body: #18304b; --muted: #516b86; }
+  .app-icon { display: block; width: 72px; height: 72px; margin: 0 auto 14px; border-radius: 16px; border: 1px solid rgba(181, 142, 73, 0.55); box-shadow: 0 6px 16px rgba(84, 52, 28, 0.18); }
+  :root { color-scheme: light; --burgundy: #7A1E2C; --burgundy-text: #7A1E2C; --ink: #2B1C14; --ink-body: #3A271B; --muted: #7A6552; }
   * { box-sizing: border-box; }
   body {
     margin: 0;
@@ -18,9 +18,9 @@
     background:
       radial-gradient(ellipse 60% 40% at 8% 0%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
       radial-gradient(ellipse 50% 35% at 92% 4%, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 70%),
-      linear-gradient(180deg, #eff7fe 0%, #e4f2fd 46%, #eef7fe 80%, #f5faff 100%);
+      linear-gradient(180deg, #FAF5EC 0%, #F5ECE0 46%, #F8F1E6 80%, #FBF7F0 100%);
     background-attachment: fixed;
-    color: #0f253d;
+    color: #2B1C14;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.55;
   }
@@ -30,36 +30,36 @@
     letter-spacing: .22em;
     font-size: .78rem;
     font-weight: 700;
-    color: #156ec2;
+    color: #7A1E2C;
     margin: 0 0 18px;
   }
-  .brand::after { content: ""; display: block; width: 44px; height: 3px; margin: 10px auto 0; border-radius: 3px; background: linear-gradient(180deg, #3fa8f6 0%, #1C82DC 50%, #1162b5 100%); }
-  a:hover { color: var(--cerulean); }
+  .brand::after { content: ""; display: block; width: 44px; height: 3px; margin: 10px auto 0; border-radius: 3px; background: linear-gradient(180deg, #9A3040 0%, #7A1E2C 50%, #5E1522 100%); }
+  a:hover { color: var(--burgundy); }
   .card {
     background:
       linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.35) 6%, rgba(255, 255, 255, 0) 16%),
       linear-gradient(125deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 40%),
-      linear-gradient(155deg, #ffffff 0%, #fafdff 55%, #f2f8fe 100%);
-    border: 1px solid rgba(28, 130, 220, 0.18);
+      linear-gradient(155deg, #ffffff 0%, #FFFDF9 55%, #FBF4E8 100%);
+    border: 1px solid #D8BE8A;
     border-radius: 24px;
     padding: 28px 22px;
     text-align: center;
     box-shadow:
-      0 6px 20px rgba(18, 86, 158, 0.08),
-      0 1.5px 4px rgba(18, 86, 158, 0.05),
+      0 6px 20px rgba(84, 52, 28, 0.08),
+      0 1.5px 4px rgba(84, 52, 28, 0.05),
       inset 0 1.5px 0 #ffffff;
   }
   h1 {
     font-family: Georgia, "Times New Roman", serif;
-    color: #0f253d;
+    color: #2B1C14;
     font-size: 1.85rem;
     line-height: 1.2;
     margin: 0 0 10px;
   }
-  .offer { font-size: 1.06rem; font-weight: 600; color: #18304b; margin: 0 0 4px; }
+  .offer { font-size: 1.06rem; font-weight: 600; color: #3A271B; margin: 0 0 4px; }
   .price {
     font-family: Georgia, "Times New Roman", serif;
-    color: #0f253d;
+    color: #2B1C14;
     font-size: 2.65rem;
     font-weight: 700;
     margin: 8px 0 0;
@@ -74,20 +74,20 @@
     font-weight: 600;
 background:
       linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.16) 38%, rgba(255, 255, 255, 0) 49%),
-      linear-gradient(180deg, #3fa8f6 0%, #2088e3 45%, #1572c9 52%, #1162b5 100%);
+      linear-gradient(180deg, #9A3040 0%, #8A2636 45%, #7A1E2C 52%, #5E1522 100%);
     border: 1px solid rgba(255, 255, 255, 0.35);
-    text-shadow: 0 1px 1px rgba(8, 52, 108, 0.25);
-    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 4px 12px rgba(20, 102, 189, 0.28);
+    text-shadow: 0 1px 1px rgba(50, 10, 16, 0.25);
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 4px 12px rgba(94, 21, 34, 0.28);
   }
   .codebox {
     margin: 4px 0 18px;
     padding: 15px;
-    border: 1px dashed rgba(28, 130, 220, 0.30);
+    border: 1px dashed rgba(181, 142, 73, 0.65);
     border-radius: 16px;
-    background: linear-gradient(180deg, #ffffff 0%, #f4f9fe 100%);
+    background: linear-gradient(180deg, #ffffff 0%, #FBF4E8 100%);
   }
   .codelabel {
-    color: #156ec2;
+    color: #7A1E2C;
     font-size: .78rem;
     font-weight: 600;
     letter-spacing: .12em;
@@ -99,7 +99,7 @@ background:
     font-size: 1.7rem;
     font-weight: 700;
     letter-spacing: .08em;
-    color: #0f253d;
+    color: #2B1C14;
     margin: 0 0 10px;
     word-break: break-all;
   }
@@ -119,17 +119,17 @@ background:
   .primary {
 background:
       linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.16) 38%, rgba(255, 255, 255, 0) 49%),
-      linear-gradient(180deg, #3fa8f6 0%, #2088e3 45%, #1572c9 52%, #1162b5 100%);
+      linear-gradient(180deg, #9A3040 0%, #8A2636 45%, #7A1E2C 52%, #5E1522 100%);
     border: 1px solid rgba(255, 255, 255, 0.35);
-    text-shadow: 0 1px 1px rgba(8, 52, 108, 0.25);
+    text-shadow: 0 1px 1px rgba(50, 10, 16, 0.25);
     color: #fff;
-    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 4px 12px rgba(20, 102, 189, 0.28);
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 4px 12px rgba(94, 21, 34, 0.28);
   }
   .secondary {
-    background: linear-gradient(180deg, #ffffff 0%, #f4f9fe 100%);
-    color: #156ec2;
-    border-color: rgba(28, 130, 220, 0.22);
-    box-shadow: inset 0 1px 0 #ffffff, 0 2px 6px rgba(18, 86, 158, 0.07);
+    background: linear-gradient(180deg, #ffffff 0%, #FBF4E8 100%);
+    color: #7A1E2C;
+    border-color: rgba(181, 142, 73, 0.55);
+    box-shadow: inset 0 1px 0 #ffffff, 0 2px 6px rgba(84, 52, 28, 0.07);
   }
   .copy {
     display: inline-block;
@@ -137,13 +137,13 @@ background:
     padding: 8px 18px;
     margin: 0;
     font-size: .92rem;
-    background: linear-gradient(180deg, #ffffff 0%, #f4f9fe 100%);
-    color: #156ec2;
-    border-color: rgba(28, 130, 220, 0.22);
+    background: linear-gradient(180deg, #ffffff 0%, #FBF4E8 100%);
+    color: #7A1E2C;
+    border-color: rgba(181, 142, 73, 0.55);
   }
-  .note { color: #516b86; font-size: .92rem; margin: 18px 0 0; }
-  .fine { color: #516b86; font-size: .85rem; text-align: center; margin: 22px 0 0; }
-  .fine a { color: #156ec2; }
+  .note { color: #7A6552; font-size: .92rem; margin: 18px 0 0; }
+  .fine { color: #7A6552; font-size: .85rem; text-align: center; margin: 22px 0 0; }
+  .fine a { color: #7A1E2C; }
   [hidden] { display: none !important; }
 </style>
 </head>
