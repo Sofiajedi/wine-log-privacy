@@ -8,7 +8,7 @@ The app does not use advertising, does not track you across other companies' app
 
 ## Age
 
-The app is intended only for adults 21 and older, and is not intended for anyone under 21. The first time you open the app, you enter your date of birth and confirm that you are 21 or older and agree to the Terms and Privacy Policy. The birthdate is checked on your iPhone and is not saved or sent anywhere. Only a yes/no confirmation that you passed, or a lock if you were under 21, is kept in the iPhone's Keychain on this device. The Keychain keeps this even if the app is deleted and reinstalled.
+The app is intended only for adults 21 and older, and is not intended for anyone under 21. Wine Log confirms that you are 21 or older before you continue. Depending on the app version, the first time you open the app you confirm this with a checkbox, or you enter your date of birth and confirm it. Any birth date entered is checked only on your device and is never stored or sent anywhere. Only a yes/no confirmation that you passed, or a lock if you were under 21, is kept in the iPhone's Keychain on this device. The Keychain keeps this even if the app is deleted and reinstalled.
 
 ## Your cellar: on your iPhone and in your private iCloud
 
@@ -36,7 +36,7 @@ If you choose Join Wine Buddies, the following is saved in an Apple CloudKit **p
 
 - **Posts** you share: your nickname, avatar choices, the wine name and details, your verdict, your tasting note, and the bottle photo you share
 - **Photos** attached to those posts
-- **Nicknames**
+- **Nicknames**: the name you choose for Connect with Wine Lovers. It is shown with your posts, comments, events, deals and friend code.
 - **Comments** you write under posts, with your nickname, avatar choices, the comment text, and the time
 - **Cheers** counts on posts
 - **Wine events** you post: the title, venue name, city or ZIP of the event, start time, an optional link and price, a short description, your nickname and avatar choices, and the time. The city or ZIP you type to find events near you stays on your iPhone; it is not your location, and the app does not ask for location access. When you search for events, that city or ZIP is sent to iCloud only as a search term.
@@ -62,7 +62,11 @@ If you sign in with Apple, the name and email Apple shares are kept on this iPho
 
 ## Open Food Facts
 
-When you use Search Online, scan a barcode, or the app fills in missing wine details, the app sends your **search text** or **barcode** to Open Food Facts (world.openfoodfacts.org), a free online product database, and downloads product **images** from it. Open Food Facts receives these requests, including your IP address, under its own privacy policy. The app does not send your name, contacts, or cellar with these requests.
+When you use Search Online, scan a barcode, or the app fills in missing wine details, the app sends your **search text** or **barcode** to Open Food Facts (world.openfoodfacts.org), a free online product database, and downloads product **images** from it. Open Food Facts receives these requests, including your IP address, under its own privacy policy. The app does not send your name, contacts, or cellar with these requests. These searches and barcode lookups are the search history described in the App Store privacy label.
+
+## Bottle photo lookup
+
+Bottle photo lookup: when the background is removed from a bottle photo and the cut-out bottle is missing its top, the app may look for a clean full-bottle photo on the web. It sends a search made from the wine's name, producer and year (for example, the wine name followed by "wine bottle") to DuckDuckGo and, if DuckDuckGo does not answer, to Bing (Microsoft), and downloads matching images from the sites that host them. These services receive the search and your IP address under their own privacy policies. Your photo, your name and your cellar are not sent.
 
 ## Where data is stored
 
